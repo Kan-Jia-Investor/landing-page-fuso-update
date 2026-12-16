@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Memilih Truk FUSO | Canter &amp; Fighter X</title>
+<meta name="description" content="Dua belas halaman untuk membantu Anda memilih truk FUSO: panduan, kuis, kalkulator rit, karoseri, hingga eCanter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJKHEMF2EY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJKHEMF2EY', { page_path: '/katalog' });
+</script>
+<style>
+  :root{
+    --ink:#0e1013; --ink2:#15181d; --card:#1a1e24; --line:#2a2f37;
+    --fg:#f2f4f7; --muted:#9aa3ae; --red:#e60012; --red2:#ff2d3f;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink); color:var(--fg);
+    font-family:'Archivo',system-ui,-apple-system,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* ---- header ---- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(14,16,19,.85);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.01em;font-size:1.05rem}
+  .brand i{width:9px;height:26px;background:var(--red);border-radius:2px;display:block}
+  .brand span{color:var(--muted);font-weight:500}
+  header a.cta{
+    color:var(--fg);text-decoration:none;font-size:.9rem;font-weight:600;
+    border:1px solid var(--line);padding:9px 17px;border-radius:999px;transition:.2s
+  }
+  header a.cta:hover{border-color:var(--red);color:var(--red2)}
+
+  /* ---- hero ---- */
+  .hero{padding:76px 0 56px;border-bottom:1px solid var(--line)}
+  .hero h1{
+    font-size:clamp(2.35rem,5.8vw,3.9rem);line-height:1.04;
+    font-weight:900;letter-spacing:-.035em;max-width:16ch
+  }
+  .hero h1 em{font-style:normal;color:var(--red2)}
+  .hero p{margin-top:22px;color:var(--muted);font-size:1.125rem;max-width:56ch}
+
+  /* ---- section ---- */
+  .sec{padding:56px 0}
+  .sec + .sec{padding-top:12px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;flex-wrap:wrap}
+  .sec-head h2{font-size:1.75rem;font-weight:800;letter-spacing:-.025em}
+  .sec-head small{color:var(--muted);font-size:.9rem;font-weight:500}
+
+  /* ---- grid ---- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+  .card{
+    display:flex;flex-direction:column;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    text-decoration:none;color:inherit;overflow:hidden;
+    transition:transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);border-color:#44505f;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .card:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+  .shot{
+    aspect-ratio:16/9;background:#20242b center/cover no-repeat;
+    display:block;position:relative;border-bottom:1px solid var(--line)
+  }
+  .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+  .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+  .body h3{font-size:1.25rem;font-weight:700;letter-spacing:-.02em}
+  .body p{color:var(--muted);font-size:.9rem;margin-top:6px;flex:1}
+  .go{
+    margin-top:16px;padding-top:14px;border-top:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;
+    font-size:.87rem;font-weight:600;color:var(--red2)
+  }
+  .go::after{content:'→';transition:transform .22s ease}
+  .card:hover .go::after{transform:translateX(5px)}
+  /* ---- footer ---- */
+  footer{border-top:1px solid var(--line);padding:34px 0;margin-top:40px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    color:var(--muted);font-size:.85rem}
+  footer a{color:var(--muted)}
+
+  @media (max-width:640px){
+    .hero{padding:52px 0 40px}
+    .sec{padding:40px 0}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand"><i></i>FUSO <span>&nbsp;Panduan Truk</span></div>
+    <a class="cta" href="#halaman">Lihat Halaman</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Temukan truk yang <em>pas</em> untuk usaha Anda.</h1>
+    <p>Dua belas halaman tentang memilih truk FUSO, dari panduan spesifikasi dan kalkulator rit sampai karoseri dan truk listrik.</p>
+  </div>
+</section>
+
+<section class="sec" id="halaman">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Semua halaman</h2>
+      <small>12 halaman</small>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="/01-truk-yang-tepat-untuk-usaha/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/CANTER-FE-71.webp"></div>
+        <div class="body">
+          <h3>Truk yang Tepat untuk Usaha Anda</h3>
+          <p>Truk yang tepat bukan yang paling besar, tapi yang paling pas dengan muatan Anda. Panduan singkat memilih truk FUSO, dari Canter sampai Fighter X.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/02-satu-merek-semua-muatan/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/th4x2/th-varian.png"></div>
+        <div class="body">
+          <h3>Satu Merek. Semua Muatan.</h3>
+          <p>Dari 5 ton sampai 36 ton GCW. Lineup truk FUSO untuk setiap jenis muatan usaha Anda.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/03-cetak-biru-membaca-spesifikasi-truk/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/CHASIS-5-4X2-FM-65-FL-Hi-GEAR.png"></div>
+        <div class="body">
+          <h3>Cetak Biru: Cara Membaca Spesifikasi Truk</h3>
+          <p>GVW, GCW, torsi, rasio gardan. Pahami angka di brosur truk, lalu pilih truk FUSO yang pas dengan muatan dan rute usaha Anda.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/04-panel-kendali-armada-fuso/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img//telematic/telematic-main.webp"></div>
+        <div class="body">
+          <h3>Panel Kendali Armada</h3>
+          <p>Truk yang untung adalah truk yang terus jalan. Pilih unit FUSO, lihat jaringan servis, dan rencanakan uptime armada Anda.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/05-tujuh-layar-mengenal-fuso/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/VARIAN-8-FM-65-FSL-HiGear_WingBox-2-3.png"></div>
+        <div class="body">
+          <h3>Tujuh Layar Mengenal FUSO</h3>
+          <p>Kota, proyek, antarkota, pelabuhan, listrik, dan layanan. Tujuh layar untuk menemukan truk FUSO yang pas dengan pekerjaan Anda.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/06-cari-truk-fuso-yang-pas-dalam-3-langkah/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-71-Box-Alumunium.webp"></div>
+        <div class="body">
+          <h3>Cari Truk FUSO yang Pas dalam 3 Langkah</h3>
+          <p>Jawab tiga pertanyaan soal muatan, rute, dan prioritas. Kami tunjukkan truk FUSO yang paling cocok untuk usahamu, lengkap dengan alasannya.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/07-perjalanan-kiriman-dari-km-0/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-71-Box-Chiller.webp"></div>
+        <div class="body">
+          <h3>Perjalanan Kiriman dari KM 0</h3>
+          <p>Ikuti perjalanan muatan dari gudang, jalan kota, tol, pelabuhan, hingga lokasi proyek. Di setiap etape, FUSO memiliki truk yang dirancang untuk jalan tersebut.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/08-nota-hitung-dulu-baru-pilih-truk/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-SHDX-Bak-Kayu.webp"></div>
+        <div class="body">
+          <h3>Hitung Dulu, Baru Pilih Truk</h3>
+          <p>Simulasikan jumlah rit dan potensi penghematan biaya armada dengan angka usaha Anda sendiri, lalu temukan kelas truk FUSO yang paling sesuai.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/09-lima-puluh-lima-tahun-bergerak-bersama/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/herobanner-FE-SHDX.webp"></div>
+        <div class="body">
+          <h3>55 Tahun Bergerak Bersama Usaha Indonesia</h3>
+          <p>Lima puluh lima tahun FUSO bergerak bersama usaha Indonesia. Dari warung grosir di kota kecil hingga perusahaan logistik nasional.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/10-dua-belas-alasan-pengusaha-pilih-fuso/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/th4x2/th-hero.png"></div>
+        <div class="body">
+          <h3>12 Alasan Pengusaha Pilih FUSO</h3>
+          <p>Pasar yang percaya, lineup yang lengkap, dan layanan yang selalu dekat. Dua belas alasan pengusaha Indonesia memilih truk FUSO.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/11-karoseri-sesuai-usaha/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-SHDX-Dump-truck.webp"></div>
+        <div class="body">
+          <h3>Karoseri Tepat, Usaha Optimal</h3>
+          <p>Box aluminium, box chiller, wingbox, dump, hingga trailer kontainer. Temukan kombinasi truk FUSO dan karoseri yang paling sesuai dengan jenis usaha Anda.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+      <a class="card" href="/12-ecanter-truk-listrik-untuk-kota/">
+        <div class="shot"><img loading="lazy" decoding="async" alt="" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/ecanter/overview-1.webp"></div>
+        <div class="body">
+          <h3>eCanter: Truk Listrik FUSO untuk Distribusi Kota</h3>
+          <p>eCanter, truk listrik FUSO untuk rute kota yang rutin. Baterai 83 kWh, jarak tempuh sekitar 140 km, nol emisi gas buang. Cek apakah eCanter cocok untuk rute usaha Anda.</p>
+          <div class="go">Buka halaman</div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Informasi produk truk FUSO — Canter &amp; Fighter X.</span>
+    <span>info-mitsubishifuso.com</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJKHEMF2EY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJKHEMF2EY');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eCanter | Truk Listrik FUSO untuk Distribusi Kota</title>
+<meta name="description" content="eCanter, truk listrik FUSO untuk rute kota yang rutin. Baterai 83 kWh, jarak tempuh sekitar 140 km, nol emisi gas buang. Cek apakah eCanter cocok untuk rute usaha Anda.">
+<link rel="icon" href="https://www.ktbfuso.co.id/wp-content/uploads/2024/02/cropped-FUSO_1_Square-1-270x270.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --grn:#0E7A3B;--grn-d:#0A5C2C;--grn-l:#E6F4EC;--lime:#B8F26B;
+ --red:#E60012;--red-d:#B8000E;--ink:#0D0F0E;--ink2:#161A18;--ink3:#202623;
+ --mu:#5C5C62;--mu2:#8F9693;--line:#E4E4E7;--soft:#F4F5F4;--yel:#FFC400;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.7;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.w{max-width:1220px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--grn)}
+.eyebrow:before{content:"";width:28px;height:1px;background:currentColor}
+svg.ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem;padding:14px 24px;border-radius:999px;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s}
+.btn:hover svg{transform:translateX(3px)}
+.b-grn{background:var(--lime);color:var(--ink)}.b-grn:hover{background:#fff}
+.b-red{background:var(--red);color:#fff}.b-red:hover{background:var(--red-d)}
+.b-dark{background:var(--ink);color:#fff}.b-dark:hover{background:#000}
+.b-wline{border:1px solid rgba(255,255,255,.3);color:#fff}.b-wline:hover{border-color:#fff}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(13,15,14,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:#222826}
+header .w{display:flex;justify-content:space-between;align-items:center;height:74px}
+.logo{background:#fff;border-radius:8px;padding:6px 12px;display:flex}
+.logo img{height:20px}
+header nav{display:flex;gap:28px;color:#C3C9C6;font-size:.9rem;font-weight:500}
+header nav a:hover,header nav a.on{color:#fff}
+header .btn{padding:10px 18px}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;min-height:100vh;padding:130px 0 0;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.hero:before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(14,122,59,.45),transparent 62%);right:-280px;top:-260px}
+.hero .w{position:relative;z-index:2;width:100%;flex:1;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #2C3330;border-radius:999px;padding:6px 14px 6px 8px;font-size:.85rem;color:#D6DCD9}
+.pill i{width:22px;height:22px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:var(--ink)}
+.pill i svg{width:13px;height:13px;stroke:var(--ink);fill:none;stroke-width:2.4}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.6rem);margin:22px 0 22px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:#B7BEBA;font-size:1.14rem;max-width:32em;margin-bottom:32px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.visual{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--ink3)}
+.visual img{width:100%;height:100%;object-fit:cover}
+.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6))}
+.batt{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;background:rgba(13,15,14,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid #2C3330;border-radius:18px;padding:16px 18px}
+.batt .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.batt .row span{color:var(--mu2)}
+.batt .row b{font-family:'JetBrains Mono',monospace;font-size:1.1rem}
+.cells{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cells i{height:14px;border-radius:3px;background:#2C3330}
+.cells i.on{background:var(--lime);animation:charge 2.8s ease-in-out infinite}
+@keyframes charge{0%,100%{opacity:1}50%{opacity:.55}}
+.hstats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #232926;margin-top:56px}
+.hstats div{padding:26px 24px 30px;border-right:1px solid #232926}
+.hstats div:first-child{padding-left:0}
+.hstats div:last-child{border-right:0}
+.hstats b{display:block;white-space:nowrap;font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.03em;line-height:1.15}
+.hstats span{color:var(--mu2);font-size:.92rem}
+
+/* sections */
+section.s{padding:110px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:48px}
+.head h2{font-size:clamp(2rem,3.4vw,2.8rem);margin-top:16px}
+.head p{color:var(--mu);font-size:1.06rem}
+
+/* benefits */
+.ben{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.bn{border:1px solid var(--line);border-radius:18px;padding:28px 24px;display:flex;flex-direction:column;gap:12px;transition:border-color .25s,transform .25s}
+.bn:hover{border-color:var(--grn);transform:translateY(-4px)}
+.bn .ic-w{width:48px;height:48px;border-radius:12px;background:var(--grn-l);color:var(--grn);display:grid;place-items:center}
+.bn h3{font-size:1.15rem;letter-spacing:-.02em}
+.bn p{color:var(--mu);font-size:.95rem}
+
+/* range checker */
+.chk{background:var(--ink);color:#fff}
+.chk .eyebrow{color:var(--lime)}
+.chk .head p{color:#B7BEBA}
+.cbox{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid #232926;border-radius:22px;overflow:hidden;background:var(--ink2)}
+.cin{padding:34px;border-right:1px solid #232926;display:flex;flex-direction:column;gap:28px}
+.q label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;margin-bottom:12px}
+.q label output{font-family:'JetBrains Mono',monospace;color:var(--lime);font-size:1.15rem}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:#2C3330;outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--lime);border:4px solid var(--ink);box-shadow:0 0 0 1px var(--lime);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--lime);border:4px solid var(--ink);cursor:pointer}
+.q small{display:flex;justify-content:space-between;color:var(--mu2);font-size:.8rem;margin-top:8px}
+.toggles{display:flex;flex-direction:column;gap:10px}
+.tg{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid #2C3330;border-radius:14px;padding:14px 16px;background:transparent;text-align:left;transition:border-color .2s,background .2s}
+.tg:hover{border-color:#4A524E}
+.tg span{font-size:.95rem}
+.tg span small{display:block;color:var(--mu2);font-size:.8rem}
+.sw{flex-shrink:0;width:44px;height:26px;border-radius:999px;background:#2C3330;position:relative;transition:background .2s}
+.sw:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.tg[aria-pressed="true"]{border-color:var(--grn);background:rgba(14,122,59,.12)}
+.tg[aria-pressed="true"] .sw{background:var(--lime)}
+.tg[aria-pressed="true"] .sw:after{transform:translateX(18px);background:var(--ink)}
+.cout{padding:34px;display:flex;flex-direction:column;gap:22px}
+.gauge{position:relative;width:220px;height:220px;margin:0 auto}
+.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge circle{fill:none;stroke-width:16}
+.gauge .bg{stroke:#2C3330}
+.gauge .fg{stroke:var(--lime);stroke-linecap:round;transition:stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1),stroke .3s}
+.gauge .lbl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.gauge .lbl b{font-size:2.6rem;letter-spacing:-.04em;line-height:1}
+.gauge .lbl span{color:var(--mu2);font-size:.85rem;margin-top:6px;max-width:120px}
+.verdict{border-radius:16px;padding:18px 20px;background:#202623;border:1px solid #2C3330}
+.verdict .mono{color:var(--mu2)}
+.verdict h3{font-size:1.35rem;margin:6px 0 6px;letter-spacing:-.02em}
+.verdict p{color:#C3C9C6;font-size:.95rem}
+.verdict.good{border-color:var(--grn);background:rgba(14,122,59,.14)}.verdict.good h3{color:var(--lime)}
+.verdict.mid{border-color:#6B5A10;background:rgba(255,196,0,.08)}.verdict.mid h3{color:var(--yel)}
+.verdict.low{border-color:#5E1A1F;background:rgba(230,0,18,.08)}.verdict.low h3{color:#FF6B76}
+.cnote{color:var(--mu2);font-size:.82rem;line-height:1.55}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.cmp .col{padding:0}
+.cmp .col+.col{border-left:1px solid var(--line)}
+.cmp .ch{padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.cmp .ch h3{font-size:1.3rem}
+.cmp .ch .mono{color:var(--mu2)}
+.cmp .col.e .ch{background:var(--grn);color:#fff}.cmp .col.e .ch .mono{color:#CFEBD9}
+.cmp .rw{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 28px;border-bottom:1px solid var(--line);font-size:.96rem}
+.cmp .rw:last-child{border-bottom:0}
+.cmp .rw dt{color:var(--mu2)}
+.cmp .rw dd{font-weight:600}
+.cmp .col.e .rw{background:var(--grn-l)}
+.cmpnote{margin-top:16px;color:var(--mu);font-size:.9rem}
+
+/* day */
+.day{background:var(--soft)}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:var(--line)}
+.tl .prog{position:absolute;left:0;top:27px;height:2px;width:0;background:var(--grn);transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.tl.in .prog{width:100%}
+.st{position:relative;display:flex;flex-direction:column;gap:12px}
+.st .dot{width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;color:var(--grn);position:relative;z-index:2;transition:border-color .4s,background .4s,color .4s}
+.tl.in .st .dot{border-color:var(--grn)}
+.tl.in .st:last-child .dot{background:var(--grn);color:#fff}
+.st .mono{color:var(--grn)}
+.st h3{font-size:1.15rem;letter-spacing:-.02em}
+.st p{color:var(--mu);font-size:.95rem}
+.st .lv{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--mu)}
+.st .lv i{flex:1;height:6px;border-radius:6px;background:#E4E4E7;position:relative;overflow:hidden}
+.st .lv i:after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--b);background:var(--grn);border-radius:6px}
+.daynote{margin-top:28px;color:var(--mu);font-size:.9rem}
+
+/* fit */
+.fit{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.fit .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#DDE3E0}
+.fit .ph img{width:100%;height:100%;object-fit:cover}
+.fl{display:flex;flex-direction:column;border-top:1px solid var(--line);margin-top:24px}
+.fl div{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.fl .ic-w{width:44px;height:44px;border-radius:12px;background:var(--grn-l);color:var(--grn);display:grid;place-items:center}
+.fl b{display:block}
+.fl span{color:var(--mu);font-size:.95rem}
+.fit h2{font-size:clamp(2rem,3.4vw,2.8rem);margin-top:16px}
+
+/* warranty */
+.war{background:var(--grn);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.war:after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.06)}
+.war .mono{color:#CFEBD9}
+.war h2{font-size:clamp(2rem,3.4vw,2.8rem);margin:14px 0 14px}
+.war p{color:#D9EFE2}
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
+.wg div{background:rgba(0,0,0,.18);border-radius:18px;padding:22px}
+.wg b{display:block;font-size:2rem;letter-spacing:-.03em;line-height:1.15}
+.wg span{color:#D9EFE2;font-size:.9rem}
+.wg div.full{grid-column:1/-1;background:rgba(255,255,255,.1)}
+
+/* faq */
+.faq{max-width:880px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:600;font-size:1.06rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";flex-shrink:0;width:14px;height:14px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s}
+.faq details[open] summary:after{transform:rotate(225deg)}
+.faq p{color:var(--mu);padding:0 0 22px;max-width:44em}
+
+/* cta */
+.cta{background:var(--ink);color:#fff;padding:100px 0;position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(14,122,59,.4),transparent 62%);left:-260px;bottom:-360px}
+.cta .w{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.cta .mono{color:var(--lime)}
+.cta h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:16px 0}
+.cta p{color:#B7BEBA;font-size:1.08rem;max-width:34em}
+.cta .acts{justify-content:flex-end}
+.fine{color:#79807D;font-size:.86rem;margin-top:40px;position:relative}
+footer{padding:28px 0}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mu);font-size:.9rem}
+footer img{height:22px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+@media(max-width:1060px){
+ .w{padding:0 22px}
+ header nav{display:none}
+ .hero .w,.head,.cbox,.fit,.war,.cta .w{grid-template-columns:1fr;gap:32px}
+ .visual{aspect-ratio:16/11}
+ .ben{grid-template-columns:1fr 1fr}
+ .cin{border-right:0;border-bottom:1px solid #232926}
+ .cmp{grid-template-columns:1fr}
+ .cmp .col+.col{border-left:0;border-top:1px solid var(--line)}
+ .tl{grid-template-columns:1fr 1fr;row-gap:36px}
+ .tl:before,.tl .prog{display:none}
+ .war{padding:40px 28px}
+ .cta .acts{justify-content:flex-start}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .hero{padding-top:104px}
+ header .btn{display:none}
+ .hstats div{padding:18px 10px 22px}.hstats b{font-size:1.4rem}.hstats span{font-size:.8rem}
+ .ben,.tl{grid-template-columns:1fr}
+ .cin,.cout{padding:24px 20px}
+ .cmp .rw{grid-template-columns:110px 1fr;padding:14px 20px}
+ .cmp .ch{padding:20px}
+ .wg b{font-size:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+ <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19 13 11"/></symbol>
+ <symbol id="i-vol" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="m17 9 4 6M21 9l-4 6"/></symbol>
+ <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/></symbol>
+ <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5"/><path d="M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></symbol>
+ <symbol id="i-city" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8h6v13"/><path d="M11 21V4h8v17"/></symbol>
+ <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+ <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></symbol>
+ <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+ <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+</svg>
+
+<header id="hdr"><div class="w">
+ <a class="logo" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/fuso%20logo%20landscape.webp" alt="FUSO"></a>
+ <nav><a href="#keunggulan">Keunggulan</a><a href="#cek">Cek rute</a><a href="#banding">Diesel vs listrik</a><a href="#hari">Satu hari</a><a href="#garansi">Garansi</a></nav>
+ <a class="btn b-grn" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Tanya eCanter</a>
+</div></header>
+
+<!-- HERO -->
+<section class="hero"><div class="w">
+ <div>
+  <span class="pill"><i><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg></i>FUSO eCanter · Truk listrik</span>
+  <h1>Antar barang <em>tanpa asap,</em> tanpa bising.</h1>
+  <p>eCanter adalah truk listrik FUSO yang dirancang untuk rute kota yang rutin. Torsi langsung terasa sejak awal, kabin tenang, dan nol emisi gas buang di setiap kilometer distribusi Anda.</p>
+  <div class="acts"><a class="btn b-grn" href="#cek">Cek kecocokan rute <svg><use href="#i-arr"/></svg></a><a class="btn b-wline" href="#banding">Diesel vs listrik</a></div>
+ </div>
+ <div class="visual rv">
+  <img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/ecanter/overview-1.webp" alt="FUSO eCanter">
+  <div class="batt"><div class="row"><span class="mono">Kapasitas baterai</span><b>83 kWh</b></div><div class="cells"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+ </div>
+</div>
+<div class="w" style="flex:0"><div class="hstats">
+ <div><b>83 kWh</b><span>kapasitas baterai</span></div>
+ <div><b>± 140 km</b><span>jarak tempuh</span></div>
+ <div><b>± 3 jam</b><span>pengisian DC</span></div>
+</div></div>
+</section>
+
+<!-- BENEFITS -->
+<section class="s" id="keunggulan"><div class="w">
+ <div class="head">
+  <div><span class="eyebrow mono">Keunggulan</span><h2>Empat alasan beralih ke listrik.</h2></div>
+  <p>eCanter membawa kemampuan angkut Canter yang sudah dikenal pelaku usaha, dengan penggerak listrik yang lebih senyap dan bersih untuk operasional di tengah kota.</p>
+ </div>
+ <div class="ben">
+  <div class="bn rv"><span class="ic-w"><svg class="ic"><use href="#i-leaf"/></svg></span><h3>Nol emisi gas buang</h3><p>Tidak ada asap knalpot selama beroperasi. Cocok untuk kawasan pusat kota, area perumahan, dan bisnis yang memiliki target pengurangan emisi.</p></div>
+  <div class="bn rv d1"><span class="ic-w"><svg class="ic"><use href="#i-vol"/></svg></span><h3>Senyap</h3><p>Motor listrik bekerja jauh lebih tenang dibanding mesin diesel. Pengiriman pagi buta atau malam hari di area perumahan tidak lagi mengganggu.</p></div>
+  <div class="bn rv d2"><span class="ic-w"><svg class="ic"><use href="#i-gauge"/></svg></span><h3>Torsi langsung</h3><p>Tenaga motor listrik tersedia penuh sejak awal. Truk terasa responsif saat berangkat dari lampu merah atau keluar dari area bongkar muat.</p></div>
+  <div class="bn rv d3"><span class="ic-w"><svg class="ic"><use href="#i-plug"/></svg></span><h3>Isi ulang di depo</h3><p>Pengisian DC sekitar 3 jam. Truk dapat diisi ulang di depo saat tidak beroperasi, sehingga siap berangkat kembali dengan baterai penuh.</p></div>
+ </div>
+</div></section>
+
+<!-- CHECKER -->
+<section class="s chk" id="cek"><div class="w">
+ <div class="head">
+  <div><span class="eyebrow mono">Cek kecocokan rute</span><h2>Apakah eCanter cocok untuk rute Anda?</h2></div>
+  <p>Geser jarak tempuh harian dan pilih kondisi operasional yang sesuai. Kami tunjukkan perkiraan pemakaian baterai dan seberapa cocok eCanter untuk pola rute Anda.</p>
+ </div>
+ <div class="cbox rv">
+  <div class="cin">
+   <div class="q">
+    <label for="km">Jarak tempuh per hari <output id="kmv">80 km</output></label>
+    <input type="range" id="km" min="10" max="250" step="5" value="80">
+    <small><span>10 km</span><span>Jarak tempuh eCanter ± 140 km</span><span>250 km</span></small>
+   </div>
+   <div class="toggles">
+    <button class="tg" data-k="city" aria-pressed="true"><span>Rute utama di dalam kota<small>Jalan kota, banyak berhenti</small></span><i class="sw"></i></button>
+    <button class="tg" data-k="depot" aria-pressed="true"><span>Truk kembali ke depo setiap hari<small>Bisa diisi ulang di lokasi tetap</small></span><i class="sw"></i></button>
+    <button class="tg" data-k="routine" aria-pressed="true"><span>Rute rutin dan dapat diprediksi<small>Titik kirim relatif sama setiap hari</small></span><i class="sw"></i></button>
+    <button class="tg" data-k="green" aria-pressed="false"><span>Ada target pengurangan emisi<small>Kebijakan perusahaan atau permintaan klien</small></span><i class="sw"></i></button>
+   </div>
+  </div>
+  <div class="cout" aria-live="polite">
+   <div class="gauge"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="84"/><circle class="fg" id="arc" cx="100" cy="100" r="84"/></svg><div class="lbl"><b id="pct">57%</b><span>perkiraan pemakaian baterai per hari</span></div></div>
+   <div class="verdict good" id="vd"><span class="mono">Hasil</span><h3 id="vt">Sangat cocok</h3><p id="vp"></p></div>
+   <p class="cnote">Perkiraan sederhana berdasarkan jarak tempuh sekitar 140 km. Jarak tempuh nyata dipengaruhi oleh berat muatan, kondisi lalu lintas, penggunaan AC, dan gaya mengemudi. Konsultasikan pola rute Anda dengan dealer untuk perhitungan yang lebih akurat.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- COMPARE -->
+<section class="s" id="banding"><div class="w">
+ <div class="head">
+  <div><span class="eyebrow mono">Diesel vs listrik</span><h2>Dua pilihan, dua kekuatan.</h2></div>
+  <p>eCanter tidak dimaksudkan untuk menggantikan semua truk diesel. Keduanya punya keunggulan masing-masing, tergantung pola rute dan kebutuhan usaha Anda.</p>
+ </div>
+ <div class="cmp rv">
+  <div class="col">
+   <div class="ch"><div><span class="mono">Diesel</span><h3>Canter FE 71</h3></div></div>
+   <dl>
+    <div class="rw"><dt>Penggerak</dt><dd>Mesin diesel 3.907 cc</dd></div>
+    <div class="rw"><dt>Rute ideal</dt><dd>Kota hingga luar kota, rute fleksibel</dd></div>
+    <div class="rw"><dt>Pengisian energi</dt><dd>Solar di SPBU</dd></div>
+    <div class="rw"><dt>Emisi gas buang</dt><dd>Ada</dd></div>
+    <div class="rw"><dt>Kebisingan</dt><dd>Suara mesin diesel</dd></div>
+    <div class="rw"><dt>Cocok untuk</dt><dd>Rute yang sering berubah atau jarak harian panjang</dd></div>
+   </dl>
+  </div>
+  <div class="col e">
+   <div class="ch"><div><span class="mono">Listrik</span><h3>eCanter</h3></div></div>
+   <dl>
+    <div class="rw"><dt>Penggerak</dt><dd>Motor listrik, baterai 83 kWh</dd></div>
+    <div class="rw"><dt>Rute ideal</dt><dd>Rute kota yang rutin, ± 140 km per pengisian</dd></div>
+    <div class="rw"><dt>Pengisian energi</dt><dd>Pengisian DC ± 3 jam</dd></div>
+    <div class="rw"><dt>Emisi gas buang</dt><dd>Nol</dd></div>
+    <div class="rw"><dt>Kebisingan</dt><dd>Senyap</dd></div>
+    <div class="rw"><dt>Cocok untuk</dt><dd>Distribusi kota rutin yang kembali ke depo setiap hari</dd></div>
+   </dl>
+  </div>
+ </div>
+ <p class="cmpnote">Banyak usaha mengombinasikan keduanya: eCanter untuk rute kota yang tetap, dan Canter diesel untuk rute yang lebih jauh atau tidak menentu.</p>
+</div></section>
+
+<!-- DAY -->
+<section class="s day" id="hari"><div class="w">
+ <div class="head">
+  <div><span class="eyebrow mono">Satu hari bersama eCanter</span><h2>Siklus kerja yang sederhana.</h2></div>
+  <p>Ilustrasi pola operasional eCanter pada rute distribusi kota. Kunci utamanya adalah rute yang terencana dan waktu pengisian di depo.</p>
+ </div>
+ <div class="tl" id="tl"><span class="prog"></span>
+  <div class="st"><span class="dot"><svg class="ic"><use href="#i-home"/></svg></span><span class="mono">Pagi</span><h3>Berangkat dari depo</h3><p>Baterai sudah terisi penuh sejak malam. Barang dimuat dan truk siap berangkat tanpa perlu mampir ke SPBU.</p><div class="lv"><span>Baterai</span><i style="--b:100%"></i></div></div>
+  <div class="st"><span class="dot"><svg class="ic"><use href="#i-city"/></svg></span><span class="mono">Siang</span><h3>Distribusi di dalam kota</h3><p>Melayani titik-titik pengiriman di pusat kota dan perumahan dengan senyap dan tanpa asap.</p><div class="lv"><span>Baterai</span><i style="--b:55%"></i></div></div>
+  <div class="st"><span class="dot"><svg class="ic"><use href="#i-sun"/></svg></span><span class="mono">Sore</span><h3>Kembali ke depo</h3><p>Setelah rute selesai, truk kembali ke depo dengan sisa baterai yang cukup sebagai cadangan.</p><div class="lv"><span>Baterai</span><i style="--b:25%"></i></div></div>
+  <div class="st"><span class="dot"><svg class="ic"><use href="#i-moon"/></svg></span><span class="mono">Malam</span><h3>Isi ulang</h3><p>Pengisian DC sekitar 3 jam selagi truk beristirahat. Esok pagi, siklus dimulai kembali.</p><div class="lv"><span>Baterai</span><i style="--b:100%"></i></div></div>
+ </div>
+ <p class="daynote">Level baterai pada ilustrasi bersifat contoh dan bukan hasil pengukuran.</p>
+</div></section>
+
+<!-- FIT -->
+<section class="s"><div class="w fit">
+ <div class="ph rv"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/ecanter/fitur-1.webp" alt="eCanter di area kota" loading="lazy"></div>
+ <div>
+  <span class="eyebrow mono">Paling cocok untuk</span>
+  <h2>Usaha yang bergerak di dalam kota.</h2>
+  <div class="fl">
+   <div class="rv"><span class="ic-w"><svg class="ic"><use href="#i-cart"/></svg></span><p><b>Ritel dan F&amp;B di pusat kota</b><span>Pengiriman rutin ke gerai, restoran, dan minimarket di area padat.</span></p></div>
+   <div class="rv d1"><span class="ic-w"><svg class="ic"><use href="#i-route"/></svg></span><p><b>Distribusi dengan rute tetap</b><span>Titik kirim yang relatif sama setiap hari dan kembali ke depo.</span></p></div>
+   <div class="rv d2"><span class="ic-w"><svg class="ic"><use href="#i-target"/></svg></span><p><b>Brand dengan target emisi</b><span>Perusahaan yang ingin menurunkan jejak emisi armada distribusinya.</span></p></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- WARRANTY -->
+<section class="s" id="garansi" style="padding-top:0"><div class="w">
+ <div class="war rv">
+  <div>
+   <span class="mono">Garansi dan layanan</span>
+   <h2>Beralih ke listrik dengan tenang.</h2>
+   <p>eCanter didukung program servis dan garansi jangka panjang, serta jaringan purna jual FUSO yang tersebar di seluruh Indonesia.</p>
+  </div>
+  <div class="wg">
+   <div><b>5 tahun</b><span>servis gratis</span></div>
+   <div><b>6 tahun</b><span>garansi, atau 180.000 km</span></div>
+   <div class="full"><b>226 dealer</b><span>didukung 20 bengkel siaga 24 jam dan 138 mobile workshop</span></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="s" style="padding-top:0"><div class="w">
+ <div class="head" style="grid-template-columns:1fr"><div style="text-align:center"><span class="eyebrow mono">Tanya jawab</span><h2>Pertanyaan yang sering diajukan.</h2></div></div>
+ <div class="faq">
+  <details open><summary>Berapa jarak tempuh eCanter dalam sekali pengisian?</summary><p>Sekitar 140 km. Jarak tempuh nyata dapat lebih pendek atau lebih panjang tergantung berat muatan, kondisi lalu lintas, penggunaan AC, dan gaya mengemudi.</p></details>
+  <details><summary>Berapa lama waktu pengisian baterai?</summary><p>Dengan pengisian DC, sekitar 3 jam. Pengisian umumnya dilakukan di depo saat truk tidak beroperasi, misalnya pada malam hari.</p></details>
+  <details><summary>Apakah eCanter bisa digunakan untuk rute luar kota?</summary><p>eCanter paling optimal untuk rute kota yang rutin dan kembali ke depo. Untuk rute luar kota yang panjang atau tidak menentu, truk diesel seperti Canter FE 71 bisa menjadi pilihan yang lebih fleksibel.</p></details>
+  <details><summary>Bagaimana dengan perawatan dan garansinya?</summary><p>eCanter mendapat servis gratis 5 tahun dan garansi 6 tahun atau 180.000 km. Perawatan dapat dilakukan melalui jaringan dealer resmi FUSO.</p></details>
+  <details><summary>Apakah saya perlu menyiapkan fasilitas pengisian sendiri?</summary><p>Kebutuhan fasilitas pengisian bergantung pada lokasi depo dan jumlah unit. Diskusikan rencana operasional Anda dengan dealer FUSO untuk mendapatkan rekomendasi yang sesuai.</p></details>
+ </div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta"><div class="w">
+ <div><span class="mono">Langkah berikutnya</span><h2>Mulai armada listrik Anda bersama FUSO.</h2><p>Ceritakan pola rute dan kebutuhan distribusi Anda ke dealer resmi FUSO. Tim kami akan membantu menilai apakah eCanter cocok untuk usaha Anda.</p></div>
+ <div class="acts"><a class="btn b-grn" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Konsultasi eCanter <svg><use href="#i-arr"/></svg></a><a class="btn b-wline" href="#cek">Cek rute lagi</a></div>
+</div>
+<div class="w"><p class="fine">Spesifikasi, program servis, dan garansi mengacu pada materi resmi FUSO dan dapat berubah sewaktu-waktu. Hasil pengecekan rute bersifat perkiraan.</p></div>
+</section>
+
+<footer><div class="w"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/fuso%20logo%20landscape.webp" alt="FUSO"><span>FUSO Indonesia · ktbfuso.co.id</span></div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll('.rv,#tl').forEach(el=>io.observe(el));
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
+
+// range checker
+const $=id=>document.getElementById(id),RANGE=140,C=2*Math.PI*84;
+const arc=$('arc');arc.style.strokeDasharray=C;
+const st={city:true,depot:true,routine:true,green:false};
+function upd(){const km=+$('km').value;$('kmv').textContent=km+' km';
+ const p=km/RANGE*100;$('pct').textContent=Math.round(p)+'%';
+ arc.style.strokeDashoffset=C*(1-Math.min(p,100)/100);
+ arc.style.stroke=p>100?'#FF6B76':p>85?'#FFC400':'#B8F26B';
+ const ops=(st.city?1:0)+(st.depot?1:0)+(st.routine?1:0);
+ let cls,t,d;
+ if(p>100){cls='low';t='Diesel lebih sesuai';d='Jarak harian Anda melebihi jarak tempuh eCanter dalam sekali pengisian. Pertimbangkan Canter diesel, atau bagi rute menjadi beberapa unit.';}
+ else if(p<=85&&ops===3){cls='good';t='Sangat cocok';d='Jarak harian masih dalam jangkauan dengan cadangan baterai yang aman, dan pola rute Anda sesuai karakter eCanter.';}
+ else if(ops>=2){cls='mid';t='Cocok, perlu dikaji';d=p>85?'Jarak harian mendekati batas jarak tempuh. Perhatikan cadangan baterai, terutama saat muatan penuh atau lalu lintas padat.':'Jarak tempuh mencukupi, namun pola rute perlu dipastikan agar truk dapat diisi ulang secara rutin.';}
+ else{cls='low';t='Diesel lebih sesuai';d='Pola rute Anda kurang rutin atau tidak kembali ke depo, sehingga pengisian ulang sulit direncanakan.';}
+ if(st.green&&cls!=='low')d+=' Target pengurangan emisi perusahaan Anda menjadi nilai tambah untuk beralih ke eCanter.';
+ $('vd').className='verdict '+cls;$('vt').textContent=t;$('vp').textContent=d;}
+$('km').addEventListener('input',upd);
+document.querySelectorAll('.tg').forEach(b=>b.addEventListener('click',()=>{const v=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',v);st[b.dataset.k]=v;upd();}));
+upd();
+</script>
+</body>
+</html>

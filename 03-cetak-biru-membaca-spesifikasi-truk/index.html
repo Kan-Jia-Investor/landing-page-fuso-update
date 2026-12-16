@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJKHEMF2EY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJKHEMF2EY');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cetak Biru: Cara Membaca Spesifikasi Truk | FUSO</title>
+<meta name="description" content="GVW, GCW, torsi, rasio gardan. Pahami angka di brosur truk, lalu pilih truk FUSO yang pas dengan muatan dan rute usaha Anda.">
+<link rel="icon" href="https://www.ktbfuso.co.id/wp-content/uploads/2024/02/cropped-FUSO_1_Square-1-270x270.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --red:#E60012;--red-d:#B8000E;--red-l:#FFE8EA;
+ --ink:#111111;--ink2:#2A2A2A;--mu:#5A5A5A;--line:#E6E6E6;
+ --soft:#F5F5F3;
+ --yel:#FFC400;--yel-l:#FFF6D6;
+ --org:#FF7A00;--org-l:#FFEEDD;
+ --grn:#14A44D;--grn-l:#E3F6EA;
+ --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{line-height:1.15;letter-spacing:-.02em;font-weight:800}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;letter-spacing:.02em}
+.hl{color:var(--red)}
+.nw{white-space:nowrap}
+.grid-bg{background-image:linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:28px 28px}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav img{height:26px}
+.nav nav{display:flex;gap:4px}
+.nav nav a{padding:8px 14px;border-radius:999px;font-weight:600;font-size:.92rem;color:var(--mu);transition:.2s;display:flex;gap:6px;align-items:center}
+.nav nav a span{font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--red)}
+.nav nav a:hover{background:var(--soft);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:13px 22px;border-radius:999px;font-size:.95rem;transition:transform .2s,background .2s;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -12px rgba(230,0,18,.9)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn-line{border:2px solid var(--ink);color:var(--ink);background:#fff}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-yel{background:var(--yel);color:var(--ink)}
+.btn-yel:hover{transform:translateY(-2px)}
+
+/* HERO */
+.hero{padding:60px 0 70px;border-bottom:1px solid var(--line)}
+.hero .w{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--yel-l);color:#7A5A00;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700}
+.hero h1{font-size:clamp(2.4rem,4.6vw,3.7rem);margin:20px 0}
+.hero p{font-size:1.12rem;color:var(--mu);max-width:32em;margin-bottom:28px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.codes{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.codes span{font-family:'JetBrains Mono',monospace;font-size:.82rem;font-weight:700;background:var(--ink);color:#fff;border-radius:8px;padding:6px 10px}
+.codes span:nth-child(2n){background:var(--red)}
+
+.draw{position:relative;border-radius:28px;border:2px solid var(--ink);background-color:#fff;padding:56px 56px 64px 72px}
+.draw .plate{position:relative;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
+.draw img{width:100%;mix-blend-mode:multiply;filter:drop-shadow(0 18px 16px rgba(0,0,0,.14))}
+.dim{position:absolute;display:flex;align-items:center;justify-content:center;color:var(--red)}
+.dim.h{left:72px;right:56px;bottom:22px;height:20px;border-left:2px solid var(--red);border-right:2px solid var(--red)}
+.dim.h:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed var(--red)}
+.dim.v{left:24px;top:56px;bottom:64px;width:20px;border-top:2px solid var(--red);border-bottom:2px solid var(--red)}
+.dim.v:before{content:"";position:absolute;top:0;bottom:0;left:50%;border-left:2px dashed var(--red)}
+.dim span{position:relative;background:#fff;font-family:'JetBrains Mono',monospace;font-size:.8rem;font-weight:700;padding:2px 8px;white-space:nowrap}
+.dim.v span{transform:rotate(-90deg)}
+.callout{position:absolute;background:var(--ink);color:#fff;border-radius:12px;padding:8px 12px;font-size:.82rem;font-weight:700;display:flex;gap:6px;align-items:center;box-shadow:0 12px 24px -12px rgba(0,0,0,.5)}
+.callout.c1{top:16px;left:72px}
+.callout.c2{top:16px;right:20px;background:var(--yel);color:var(--ink)}
+.corner{position:absolute;right:16px;bottom:-14px;background:#fff;border:2px solid var(--ink);border-radius:8px;padding:2px 10px;font-family:'JetBrains Mono',monospace;font-size:.72rem;font-weight:700}
+
+/* SECTION BASE */
+section.s{padding:96px 0 0}
+.head{max-width:720px;margin-bottom:36px}
+.ref{display:inline-flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:.8rem;font-weight:700;color:var(--red)}
+.ref b{background:var(--red);color:#fff;border-radius:6px;padding:2px 8px}
+h2{font-size:clamp(1.9rem,3.4vw,2.7rem);margin:14px 0}
+.lead{color:var(--mu);font-size:1.08rem}
+
+/* GLOSSARY */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.f{cursor:pointer;font:inherit;font-weight:700;font-size:.95rem;border:2px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;display:inline-flex;gap:8px;align-items:center;transition:.2s}
+.f:hover{border-color:var(--ink)}
+.f.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.f small{font-family:'JetBrains Mono',monospace;font-size:.75rem;opacity:.7}
+.gl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.term{border:2px solid var(--line);border-radius:var(--r);padding:26px 24px 22px;background:#fff;display:flex;flex-direction:column;gap:8px;transition:border-color .25s,transform .25s,opacity .3s}
+.term:hover{border-color:var(--ink);transform:translateY(-4px)}
+.term.hide{display:none}
+.term .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.term .em{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem}
+.term .id{font-family:'JetBrains Mono',monospace;font-size:.78rem;font-weight:700;color:var(--mu);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.term h3{font-size:1.4rem}
+.term em{font-style:normal;font-size:.88rem;font-weight:600;color:var(--red)}
+.term p{font-size:.96rem;color:var(--mu)}
+.ex{margin-top:auto;padding-top:14px}
+.ex div{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:.88rem;color:var(--mu);line-height:1.45}
+.ex b{display:block;color:var(--ink);font-size:1rem;margin-top:2px}
+.bg-red{background:var(--red-l)}.bg-yel{background:var(--yel-l)}.bg-grn{background:var(--grn-l)}.bg-org{background:var(--org-l)}
+
+/* MODELS */
+.models{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:2px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 22px 40px -26px rgba(230,0,18,.5)}
+.card .pic{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:18px;border-bottom:2px solid var(--line);position:relative}
+.card .pic img{max-height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .35s}
+.card:hover .pic img{transform:scale(1.06)}
+.card .code{position:absolute;top:12px;left:12px;font-family:'JetBrains Mono',monospace;font-size:.75rem;font-weight:700;background:var(--ink);color:#fff;border-radius:6px;padding:3px 8px}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .cat{font-size:.82rem;font-weight:700;color:var(--red)}
+.card h3{font-size:1.22rem}
+.card p{font-size:.93rem;color:var(--mu)}
+.tb{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--line)}
+.tb div{padding:12px 6px;text-align:center;border-right:1px solid var(--line)}
+.tb div:last-child{border-right:0}
+.tb span{display:block;font-size:.75rem;color:var(--mu);font-weight:600}
+.tb b{font-size:.9rem;white-space:nowrap}
+.note{margin-top:20px;background:var(--soft);border-radius:16px;padding:16px 20px;font-size:.92rem;color:var(--mu);display:flex;gap:10px}
+
+/* STEPS + NET */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.steps{display:flex;flex-direction:column;gap:14px}
+.step{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;border:2px solid var(--line);border-radius:20px;padding:20px 22px;background:#fff;transition:border-color .25s}
+.step:hover{border-color:var(--ink)}
+.step .n{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;position:relative}
+.step .n i{position:absolute;bottom:-6px;right:-6px;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.72rem;font-weight:700;background:var(--ink);color:#fff;border-radius:6px;padding:2px 6px}
+.step h4{font-size:1.15rem;margin-bottom:4px}
+.step p{font-size:.95rem;color:var(--mu)}
+.netbox{background:var(--ink);color:#fff;border-radius:28px;padding:30px 28px;position:sticky;top:96px}
+.netbox h3{font-size:1.4rem;margin:10px 0 18px}
+.netbox .ref{color:var(--yel)}
+.netbox .ref b{background:var(--yel);color:var(--ink)}
+.nl{display:flex;flex-direction:column}
+.nl div{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px dashed #3a3a3a}
+.nl div:last-child{border-bottom:0}
+.nl .em{font-size:1.4rem;width:44px;height:44px;border-radius:12px;background:#222;display:grid;place-items:center;flex-shrink:0}
+.nl b{font-size:1.5rem;line-height:1.1;min-width:84px}
+.nl span{font-size:.92rem;color:#cfcfcf;line-height:1.35}
+
+/* TITLE BLOCK CTA */
+.tblock{margin:96px 0 0;border:2px solid var(--ink);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.5fr 1fr}
+.tblock .l{padding:40px;background-color:#fff}
+.tblock h2{margin:12px 0 10px}
+.tblock .l p{color:var(--mu);margin-bottom:24px;max-width:30em}
+.tblock .r{background:var(--red);color:#fff;display:grid;grid-template-columns:1fr 1fr;border-left:2px solid var(--ink)}
+.tblock .r div{padding:20px 22px;border-bottom:2px solid rgba(0,0,0,.25);border-right:2px solid rgba(0,0,0,.25)}
+.tblock .r div:nth-child(2n){border-right:0}
+.tblock .r span{display:block;font-family:'JetBrains Mono',monospace;font-size:.75rem;opacity:.85}
+.tblock .r b{font-size:1.05rem}
+.tblock .r a{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);font-weight:800;font-size:1.05rem;padding:22px;transition:background .2s}
+.tblock .r a:hover{background:#000}
+
+footer{padding:44px 0 52px}
+footer .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--mu);font-size:.88rem}
+footer img{height:24px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+@media(max-width:980px){
+ .nav nav{display:none}
+ .hero .w,.split,.tblock{grid-template-columns:1fr}
+ .draw{max-width:600px;width:100%;margin:0 auto}
+ .gl,.models{grid-template-columns:1fr 1fr}
+ .netbox{position:static}
+ .tblock .r{border-left:0;border-top:2px solid var(--ink)}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .hero{padding-top:40px}
+ .gl,.models{grid-template-columns:1fr}
+ .draw{padding:52px 18px 56px 50px}
+ .dim.h{left:50px;right:18px;bottom:18px}
+ .dim.v{left:14px;top:52px;bottom:56px}
+ .callout{font-size:.74rem;padding:6px 10px}
+ .callout.c1{left:50px;top:12px}
+ .callout.c2{top:auto;bottom:-14px;right:auto;left:50px}
+ .corner{display:none}
+ .step{grid-template-columns:52px 1fr;gap:14px;padding:18px}
+ .step .n{width:52px;height:52px;font-size:1.4rem}
+ .tblock .l{padding:28px 22px}
+ .nav .btn{padding:10px 16px;font-size:.88rem}
+ .f{padding:9px 14px;font-size:.9rem}
+}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="w">
+ <a href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/fuso%20logo%20landscape.webp" alt="FUSO"></a>
+ <nav><a href="#istilah"><span>01</span>Istilah</a><a href="#model"><span>02</span>Model</a><a href="#langkah"><span>03</span>Langkah</a></nav>
+ <a class="btn btn-red" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">💬 Konsultasi</a>
+</div></header>
+
+<!-- HERO -->
+<section class="hero grid-bg"><div class="w">
+ <div>
+  <span class="pill">📐 Cetak biru armada</span>
+  <h1>Baca spesifikasi <span class="hl">sebelum</span> beli truk.</h1>
+  <p>GVW, GCW, torsi, rasio gardan. Angka-angka di brosur truk bukan hiasan. Pahami artinya, lalu pilih truk FUSO yang pas dengan muatan dan rute usaha Anda.</p>
+  <div class="acts">
+   <a class="btn btn-red" href="#istilah">📖 Mulai membaca</a>
+   <a class="btn btn-line" href="#model">Lihat 4 model</a>
+  </div>
+  <div class="codes"><span>GVW</span><span>GCW</span><span>PS</span><span>Nm</span><span>tan θ</span><span>mm</span></div>
+ </div>
+ <div class="draw grid-bg rv">
+  <div class="plate"><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/CHASIS-5-4X2-FM-65-FL-Hi-GEAR.png" alt="Sasis Fighter X FM65FL"></div>
+  <div class="dim h"><span>P 9.380 mm</span></div>
+  <div class="dim v"><span>T 2.695 mm</span></div>
+  <span class="callout c1">⚙️ Mesin 6M60 · 240 PS</span>
+  <span class="callout c2">⚖️ GVW 16.000 kg</span>
+  <span class="corner">FIGHTER X FM65FL</span>
+ </div>
+</div></section>
+
+<!-- GLOSSARY -->
+<section class="s" id="istilah"><div class="w">
+ <div class="head">
+  <span class="ref"><b>01</b> Istilah</span>
+  <h2>Kamus spesifikasi truk, <span class="hl nw">versi gampang 📖</span></h2>
+  <p class="lead">Ada 9 istilah penting. Masing-masing disertai contoh angka dari truk FUSO, jadi Anda bisa langsung membandingkan.</p>
+ </div>
+ <div class="filters" role="tablist">
+  <button class="f on" data-c="all">Semua <small>9</small></button>
+  <button class="f" data-c="berat">⚖️ Berat <small>2</small></button>
+  <button class="f" data-c="mesin">⚙️ Mesin &amp; tenaga <small>4</small></button>
+  <button class="f" data-c="dimensi">📏 Dimensi &amp; tangki <small>3</small></button>
+ </div>
+ <div class="gl">
+  <div class="term rv" data-c="berat"><div class="top"><span class="em bg-red">⚖️</span><span class="id">T-01</span></div><h3>GVW</h3><em>Gross Vehicle Weight</em><p>Berat total maksimum truk saat terisi: sasis, kabin, karoseri, sopir, dan muatan. Muatan bersih = GVW dikurangi berat kosong.</p><div class="ex"><div>Contoh<b>Canter FE SHDX · 8.500 kg</b></div></div></div>
+  <div class="term rv" data-c="berat"><div class="top"><span class="em bg-red">🚛</span><span class="id">T-02</span></div><h3>GCW</h3><em>Gross Combination Weight</em><p>Berat total maksimum truk penarik ditambah trailer dan muatannya. Angka kunci untuk tractor head.</p><div class="ex"><div>Contoh<b>FM65F Tractor Head · 36.000 kg</b></div></div></div>
+  <div class="term rv" data-c="mesin"><div class="top"><span class="em bg-yel">💪</span><span class="id">T-03</span></div><h3>Tenaga (PS)</h3><em>Daya maksimum mesin</em><p>Menentukan seberapa cepat truk mencapai kecepatan jelajah, terutama saat bermuatan di jalan tol.</p><div class="ex"><div>Contoh<b>Fighter X FM65FL · 240 PS</b></div></div></div>
+  <div class="term rv" data-c="mesin"><div class="top"><span class="em bg-yel">🔩</span><span class="id">T-04</span></div><h3>Torsi</h3><em>Kgm atau Nm</em><p>Daya dorong mesin. Torsi besar di putaran rendah membuat truk kuat berangkat dari diam dan menanjak.</p><div class="ex"><div>Contoh<b>FM65F TH · 880 Nm @1.200–2.000 rpm</b></div></div></div>
+  <div class="term rv" data-c="mesin"><div class="top"><span class="em bg-yel">⚙️</span><span class="id">T-05</span></div><h3>Rasio gardan</h3><em>Final drive ratio</em><p>Angka lebih besar berarti tarikan lebih kuat, tapi kecepatan puncak lebih rendah. Pilih sesuai medan.</p><div class="ex"><div>Contoh<b>Canter FE SHDX · 6.666</b></div></div></div>
+  <div class="term rv" data-c="mesin"><div class="top"><span class="em bg-yel">⛰️</span><span class="id">T-06</span></div><h3>Daya tanjak</h3><em>Gradeability</em><p>Kemampuan truk menaklukkan tanjakan saat bermuatan penuh. Penting untuk proyek, tambang, dan perkebunan.</p><div class="ex"><div>Contoh<b>Canter FE SHDX · 46 tan θ</b></div></div></div>
+  <div class="term rv" data-c="dimensi"><div class="top"><span class="em bg-grn">🔄</span><span class="id">T-07</span></div><h3>Radius putar</h3><em>Turning radius</em><p>Semakin kecil, semakin mudah berputar di gang, pasar, dan area bongkar muat yang sempit.</p><div class="ex"><div>Contoh<b>Canter FE 71 · 5,2 m</b></div></div></div>
+  <div class="term rv" data-c="dimensi"><div class="top"><span class="em bg-grn">📏</span><span class="id">T-08</span></div><h3>Jarak sumbu</h3><em>Wheelbase</em><p>Jarak antara as depan dan belakang. Menentukan panjang karoseri yang bisa dipasang dan kestabilan truk.</p><div class="ex"><div>Contoh<b>Fighter X FM65FL · 5.550 mm</b></div></div></div>
+  <div class="term rv" data-c="dimensi"><div class="top"><span class="em bg-grn">⛽</span><span class="id">T-09</span></div><h3>Kapasitas tangki</h3><em>Liter solar</em><p>Menentukan seberapa jauh truk bisa berjalan sebelum isi ulang. Krusial untuk rute antarkota.</p><div class="ex"><div>Contoh<b>Fighter X · 200 liter</b></div></div></div>
+ </div>
+</div></section>
+
+<!-- MODELS -->
+<section class="s" id="model"><div class="w">
+ <div class="head">
+  <span class="ref"><b>02</b> Model</span>
+  <h2>Empat lembar, <span class="hl nw">empat kebutuhan 🚚</span></h2>
+  <p class="lead">Sekarang pakai istilah tadi untuk membaca spesifikasi lineup FUSO.</p>
+ </div>
+ <div class="models">
+  <div class="card rv"><div class="pic bg-grn"><span class="code">M-01</span><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/CANTER-FE-71.webp" alt="Canter FE 71" loading="lazy"></div><div class="body"><span class="cat">🏙️ Truk ringan</span><h3>Canter FE 71</h3><p>Distribusi kota dan UMKM. Ringkas, lincah, hemat ruang parkir.</p></div><div class="tb"><div><span>Mesin</span><b>3.907 cc</b></div><div><span>GVW</span><b>5.150 kg</b></div><div><span>Radius</span><b>5,2 m</b></div></div></div>
+  <div class="card rv"><div class="pic bg-yel"><span class="code">M-02</span><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-SHDX-Dump-truck.webp" alt="Canter FE SHDX" loading="lazy"></div><div class="body"><span class="cat">⛰️ Truk ringan medan berat</span><h3>Canter FE SHDX</h3><p>Material proyek dan jalan menanjak. Varian paling kuat menanjak di keluarga Canter.</p></div><div class="tb"><div><span>Tenaga</span><b>136 PS</b></div><div><span>GVW</span><b>8.500 kg</b></div><div><span>Tanjak</span><b>46 tan θ</b></div></div></div>
+  <div class="card rv"><div class="pic bg-org"><span class="code">M-03</span><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/VARIAN-8-FM-65-FSL-HiGear_WingBox-2-3.png" alt="Fighter X FM65FL" loading="lazy"></div><div class="body"><span class="cat">🛣️ Truk menengah</span><h3>Fighter X FM65FL</h3><p>Antarkota dan antarpulau. Rem angin penuh dengan ABS dan exhaust brake.</p></div><div class="tb"><div><span>Tenaga</span><b>240 PS</b></div><div><span>GVW</span><b>16.000 kg</b></div><div><span>Tangki</span><b>200 L</b></div></div></div>
+  <div class="card rv"><div class="pic bg-red"><span class="code">M-04</span><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/th4x2/th-varian.png" alt="Fighter X FM65F Tractor Head" loading="lazy"></div><div class="body"><span class="cat">🚢 Penarik</span><h3>FM65F Tractor Head</h3><p>Kontainer, flatbed, car carrier. Transmisi Eaton 9 percepatan.</p></div><div class="tb"><div><span>Tenaga</span><b>270 PS</b></div><div><span>GCW</span><b>36.000 kg</b></div><div><span>Radius</span><b>6,4 m</b></div></div></div>
+ </div>
+ <div class="note">ℹ️ <span>Spesifikasi mengacu pada situs resmi FUSO dan dapat berubah sewaktu-waktu. Lineup lain: Canter FE 74, FE 74 HD, FE 84G, eCanter, Fighter X 6x2 dan 6x4.</span></div>
+</div></section>
+
+<!-- STEPS -->
+<section class="s" id="langkah"><div class="w">
+ <div class="head">
+  <span class="ref"><b>03</b> Langkah</span>
+  <h2>Empat langkah memilih, <span class="hl nw">urut dari atas 👇</span></h2>
+ </div>
+ <div class="split">
+  <div class="steps">
+   <div class="step rv"><span class="n bg-red">⚖️<i>01</i></span><div><h4>Ukur muatan</h4><p>Catat berat rata-rata dan maksimum per rit. Bandingkan dengan GVW dikurangi berat kosong.</p></div></div>
+   <div class="step rv"><span class="n bg-yel">🗺️<i>02</i></span><div><h4>Petakan rute</h4><p>Kota, tol, atau medan berat. Pilih radius putar, tangki, dan rasio gardan yang sesuai.</p></div></div>
+   <div class="step rv"><span class="n bg-org">📦<i>03</i></span><div><h4>Tentukan karoseri</h4><p>Box, box pendingin, bak kayu, wingbox, dump, atau tangki. Cek jarak sumbu yang cocok.</p></div></div>
+   <div class="step rv"><span class="n bg-grn">🔧<i>04</i></span><div><h4>Cek jaringan servis</h4><p>Pastikan ada dealer dan bengkel di sepanjang rute operasional.</p></div></div>
+  </div>
+  <div class="netbox rv">
+   <span class="ref"><b>✓</b> Dukungan</span>
+   <h3>Jaringan FUSO di seluruh Indonesia 🇮🇩</h3>
+   <div class="nl">
+    <div><span class="em">🏢</span><b>226</b><span>Dealer</span></div>
+    <div><span class="em">🕐</span><b>20</b><span>Bengkel siaga 24 jam</span></div>
+    <div><span class="em">📦</span><b>23</b><span>Depo suku cadang</span></div>
+    <div><span class="em">🚐</span><b>138</b><span>Mobile workshop</span></div>
+    <div><span class="em">🏪</span><b>7.875</b><span>Outlet suku cadang di seluruh Indonesia</span></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- CTA TITLE BLOCK -->
+<div class="w"><section class="tblock rv">
+ <div class="l grid-bg">
+  <span class="ref"><b>✍️</b> Siap memilih?</span>
+  <h2>Sudah paham angkanya? <span class="hl nw">Saatnya konsultasi.</span></h2>
+  <p>Bawa catatan muatan dan rute Anda ke dealer resmi FUSO terdekat.</p>
+  <a class="btn btn-red" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Konsultasi di FUSO →</a>
+ </div>
+ <div class="r">
+  <div><span>Judul gambar</span><b>Cetak Biru Armada FUSO</b></div>
+  <div><span>Lembar</span><b>01–03</b></div>
+  <div><span>Skala</span><b>1 : usaha Anda</b></div>
+  <div><span>Revisi</span><b>2026</b></div>
+  <a href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">🌐 Kunjungi ktbfuso.co.id</a>
+ </div>
+</section></div>
+
+<footer><div class="w"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/fuso%20logo%20landscape.webp" alt="FUSO"><span>Spesifikasi dapat berubah sewaktu-waktu.</span></div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.f').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.f').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ const c=b.dataset.c;
+ document.querySelectorAll('.term').forEach(t=>{t.classList.toggle('hide',c!=='all'&&t.dataset.c!==c);t.classList.add('in')});
+}));
+</script>
+</body>
+</html>

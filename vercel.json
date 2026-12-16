@@ -1,0 +1,128 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "truk-yang-tepat-untuk-usaha.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/01-truk-yang-tepat-untuk-usaha/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "satu-merek-semua-muatan.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/02-satu-merek-semua-muatan/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cetak-biru-membaca-spesifikasi-truk.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/03-cetak-biru-membaca-spesifikasi-truk/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "panel-kendali-armada-fuso.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/04-panel-kendali-armada-fuso/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "tujuh-layar-mengenal-fuso.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/05-tujuh-layar-mengenal-fuso/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cari-truk-fuso-yang-pas-dalam-3-langkah.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/06-cari-truk-fuso-yang-pas-dalam-3-langkah/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "perjalanan-kiriman-dari-km-0.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/07-perjalanan-kiriman-dari-km-0/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "nota-hitung-dulu-baru-pilih-truk.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/08-nota-hitung-dulu-baru-pilih-truk/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "lima-puluh-lima-tahun-bergerak-bersama.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/09-lima-puluh-lima-tahun-bergerak-bersama/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "dua-belas-alasan-pengusaha-pilih-fuso.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/10-dua-belas-alasan-pengusaha-pilih-fuso/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "karoseri-sesuai-usaha.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/11-karoseri-sesuai-usaha/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter-truk-listrik-untuk-kota.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/12-ecanter-truk-listrik-untuk-kota/index.html"
+    },
+    {
+      "source": "/",
+      "destination": "/home.html"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJKHEMF2EY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJKHEMF2EY');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hitung Dulu, Baru Pilih Truk | Kalkulator Rit FUSO</title>
+<meta name="description" content="Simulasikan jumlah rit dan potensi penghematan biaya armada dengan angka usaha Anda sendiri, lalu temukan kelas truk FUSO yang paling sesuai.">
+<link rel="icon" href="https://www.ktbfuso.co.id/wp-content/uploads/2024/02/cropped-FUSO_1_Square-1-270x270.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --red:#E60012;--red-d:#B8000E;--red-l:#FDECEE;--ink:#0F0F10;--ink2:#2B2B2E;--mu:#5C5C62;--mu2:#8A8A90;
+ --line:#E4E4E7;--soft:#F5F5F4;--yel:#FFC400;--yel-l:#FFF7DB;--grn:#127A3E;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.7;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.15}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.num{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;letter-spacing:-.01em}
+.eyebrow{color:var(--red);display:inline-flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}
+svg.ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem;padding:14px 24px;border-radius:10px;transition:background .2s,border-color .2s;white-space:nowrap}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s}
+.btn:hover svg{transform:translateX(3px)}
+.b-red{background:var(--red);color:#fff}.b-red:hover{background:var(--red-d)}
+.b-dark{background:var(--ink);color:#fff}.b-dark:hover{background:#000}
+.b-line{border:1px solid var(--line);color:var(--ink);background:#fff}.b-line:hover{border-color:var(--ink)}
+.b-wline{border:1px solid rgba(255,255,255,.3);color:#fff}.b-wline:hover{border-color:#fff}
+
+/* nav */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.top img{height:24px}
+.top nav{display:flex;gap:28px;font-size:.92rem;font-weight:500;color:var(--mu)}
+.top nav a:hover{color:var(--ink)}
+.top .btn{padding:10px 18px}
+
+/* hero + calculator */
+.hero{padding:72px 0 96px;background:linear-gradient(180deg,var(--soft) 0,#fff 100%)}
+.hero .w{display:grid;grid-template-columns:1fr 480px;gap:64px;align-items:start}
+.hero h1{font-size:clamp(2.6rem,5vw,4.2rem);margin:20px 0 24px}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 68%,var(--yel) 68%)}
+.hero .lead{color:var(--mu);font-size:1.12rem;margin-bottom:16px;max-width:34em}
+.points{margin:32px 0 36px;border-top:1px solid var(--line)}
+.points div{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.points .ic-w{width:44px;height:44px;border-radius:10px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--red)}
+.points b{display:block;font-size:1rem}
+.points span{color:var(--mu);font-size:.95rem}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+
+.calc{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 60px -36px rgba(0,0,0,.35);position:sticky;top:96px;overflow:hidden}
+.calc .hd{padding:22px 26px;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center}
+.calc .hd b{font-size:1.05rem}
+.calc .hd span{color:var(--mu2)}
+.fields{padding:20px 26px 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fld.full{grid-column:1/-1}
+.fld label{font-size:.84rem;font-weight:600;color:var(--ink2)}
+.inp{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;background:var(--soft);transition:border-color .2s,background .2s}
+.inp:focus-within{border-color:var(--ink);background:#fff}
+.inp input{flex:1;min-width:0;width:100%;border:0;background:transparent;font:600 1rem 'JetBrains Mono',monospace;padding:11px 12px;color:var(--ink);outline:none}
+.inp em{font-style:normal;font-size:.8rem;color:var(--mu2);padding-right:12px;white-space:nowrap}
+.inp.pre em{padding:0 0 0 12px}
+.out{padding:18px 26px 22px;border-top:1px dashed var(--line);margin-top:12px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.cmp div{background:var(--soft);border-radius:12px;padding:14px}
+.cmp span{display:block;font-size:.8rem;color:var(--mu)}
+.cmp b{font-size:1.7rem;line-height:1.2}
+.cmp small{font-size:.8rem;color:var(--mu2)}
+.bars{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.bar{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center;font-size:.78rem;color:var(--mu)}
+.bar i{display:block;height:8px;border-radius:8px;background:var(--mu2);transition:width .4s}
+.bar.n i{background:var(--red)}
+.ln{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;font-size:.92rem;border-bottom:1px solid var(--line)}
+.ln:last-of-type{border-bottom:0}
+.ln span{color:var(--mu)}
+.save{margin:0 -26px -22px;padding:20px 26px;background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.save span{font-size:.8rem;color:#B8B8BE;display:block}
+.save b{font-size:1.6rem;color:var(--yel);line-height:1.2}
+.save .yr{text-align:right}
+.save .yr b{font-size:1.05rem;color:#fff}
+.calc .fine{padding:14px 26px 18px;font-size:.78rem;color:var(--mu2);line-height:1.55;background:var(--soft)}
+
+/* sections */
+section.s{padding:100px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:48px}
+.head h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-top:16px}
+.head p{color:var(--mu);font-size:1.06rem}
+
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.rule{padding:28px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.rule:last-child{border-right:0}
+.rule .n{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:.85rem;color:var(--red)}
+.rule h3{font-size:1.12rem}
+.rule p{color:var(--mu);font-size:.95rem}
+.rule.hl{background:var(--yel-l)}
+
+/* formula */
+.formula{margin-top:24px;background:var(--ink);color:#fff;border-radius:16px;padding:28px 32px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}
+.formula .mono{color:var(--yel)}
+.formula code{font-family:'JetBrains Mono',monospace;font-size:1.02rem;line-height:1.9;color:#E4E4E7}
+.formula code b{color:#fff}
+
+/* models */
+.models{background:var(--soft)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.mc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.mc:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(0,0,0,.35)}
+.mc .pic{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:22px;border-bottom:1px solid var(--line);position:relative;background:#fff}
+.mc .pic img{max-height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .4s}
+.mc:hover .pic img{transform:scale(1.04)}
+.mc .cls{position:absolute;left:14px;top:12px;color:var(--mu2)}
+.mc .bd{padding:20px 22px;flex:1;display:flex;flex-direction:column;gap:6px}
+.mc h3{font-size:1.15rem}
+.mc p{color:var(--mu);font-size:.92rem}
+.mc .sp{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.mc .sp div{padding:14px 18px;border-right:1px solid var(--line)}
+.mc .sp div:last-child{border-right:0}
+.mc .sp b{display:block;font-size:1.05rem}
+.mc .sp span{font-size:.78rem;color:var(--mu2)}
+.mc a.more{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-top:1px solid var(--line);font-weight:600;font-size:.9rem;transition:background .2s}
+.mc a.more:hover{background:var(--soft)}
+.mc a.more svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.note{margin-top:20px;color:var(--mu);font-size:.9rem}
+
+/* hidden cost */
+.hc{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.hc h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin:16px 0 18px}
+.hc .lead{color:var(--mu);font-size:1.06rem;margin-bottom:16px}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:28px}
+.nums div{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div:nth-child(2n){border-right:0}
+.nums div:last-child{grid-column:1/-1;border-bottom:0;background:var(--soft)}
+.nums b{display:block;font-size:1.9rem;line-height:1.15;letter-spacing:-.02em}
+.nums span{color:var(--mu);font-size:.9rem}
+.svc{display:flex;flex-direction:column;gap:16px}
+.sv{display:grid;grid-template-columns:200px 1fr;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:box-shadow .25s}
+.sv:hover{box-shadow:0 20px 36px -26px rgba(0,0,0,.35)}
+.sv .ph{background:#1D1D20;min-height:150px}
+.sv .ph img{width:100%;height:100%;object-fit:cover}
+.sv .bd{padding:22px 24px}
+.sv .ic{color:var(--red);margin-bottom:8px}
+.sv h3{font-size:1.12rem;margin-bottom:6px}
+.sv p{color:var(--mu);font-size:.95rem}
+
+/* cta */
+.cta{background:var(--ink);color:#fff;padding:90px 0}
+.cta .w{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.cta .mono{color:var(--yel)}
+.cta h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:16px 0}
+.cta p{color:#B8B8BE;font-size:1.08rem;max-width:34em}
+.cta .acts{justify-content:flex-end}
+.fine2{color:#7A7A80;font-size:.86rem;margin-top:36px}
+footer{padding:30px 0}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mu);font-size:.9rem}
+footer img{height:22px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+@media(max-width:1060px){
+ .w{padding:0 22px}
+ .top nav{display:none}
+ .hero .w,.head,.hc,.cta .w{grid-template-columns:1fr;gap:32px}
+ .calc{position:static;max-width:560px}
+ .rules{grid-template-columns:1fr 1fr}
+ .rule:nth-child(2){border-right:0}
+ .rule:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .grid4{grid-template-columns:1fr 1fr}
+ .formula{grid-template-columns:1fr;gap:12px}
+ .cta .acts{justify-content:flex-start}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .hero{padding:44px 0 72px}
+ .fields{grid-template-columns:1fr;padding:18px 18px 6px}
+ .calc .hd,.out,.calc .fine{padding-left:18px;padding-right:18px}
+ .save{margin:0 -18px -22px;padding:18px}
+ .save b{font-size:1.3rem}
+ .rules,.grid4{grid-template-columns:1fr}
+ .rule{border-right:0;border-bottom:1px solid var(--line)}
+ .rule:last-child{border-bottom:0}
+ .sv{grid-template-columns:1fr}.sv .ph{aspect-ratio:16/9;min-height:0}
+ .top .btn{padding:9px 14px;font-size:.88rem}
+ .formula{padding:22px}
+ .formula code{font-size:.88rem}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14"/><path d="M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+ <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+ <symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+ <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/></symbol>
+ <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9"/><path d="M12 8v13"/><path d="M12 8S10 3 7.5 4.5 9 8 12 8zM12 8s2-5 4.5-3.5S15 8 12 8z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="top"><div class="w">
+ <a href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/fuso%20logo%20landscape.webp" alt="FUSO"></a>
+ <nav><a href="#hitung">Kalkulator</a><a href="#cara-baca">Cara membaca</a><a href="#kelas">Kelas truk</a><a href="#layanan">Layanan</a></nav>
+ <a class="btn b-dark" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Cari dealer</a>
+</div></header>
+
+<!-- HERO + CALC -->
+<section class="hero" id="hitung"><div class="w">
+ <div>
+  <span class="eyebrow mono">Untuk pemilik usaha yang teliti</span>
+  <h1>Hitung dulu, <u>baru</u> pilih truk.</h1>
+  <p class="lead">Truk yang terlalu kecil membuat jumlah rit membengkak, sopir cepat lelah, dan biaya per rit menumpuk. Truk yang terlalu besar justru sering berjalan setengah kosong, sehingga kapasitasnya tidak termanfaatkan.</p>
+  <p class="lead">Gunakan nota hitung di samping dengan angka usaha Anda sendiri. Dalam hitungan detik, Anda dapat melihat selisih jumlah rit dan potensi penghematan biaya ketika beralih ke truk dengan kapasitas yang lebih sesuai.</p>
+  <div class="points">
+   <div><span class="ic-w"><svg class="ic"><use href="#i-scale"/></svg></span><p><b>Berbasis muatan riil</b><span>Masukkan muatan harian dan kapasitas per rit sesuai kondisi di lapangan.</span></p></div>
+   <div><span class="ic-w"><svg class="ic"><use href="#i-loop"/></svg></span><p><b>Bandingkan jumlah rit</b><span>Lihat berapa rit yang bisa dihemat setiap hari dan setiap bulan.</span></p></div>
+   <div><span class="ic-w"><svg class="ic"><use href="#i-coin"/></svg></span><p><b>Estimasi penghematan</b><span>Ketahui potensi penghematan biaya bulanan dan tahunan sebagai bahan diskusi dengan dealer.</span></p></div>
+  </div>
+  <div class="acts"><a class="btn b-red" href="#cara-baca">Cara membaca hasil <svg><use href="#i-arr"/></svg></a><a class="btn b-line" href="#kelas">Lihat kelas truk</a></div>
+ </div>
+
+ <aside class="calc" aria-label="Kalkulator rit">
+  <div class="hd"><b>Nota Hitung Armada</b><span class="mono">Simulasi</span></div>
+  <div class="fields">
+   <div class="fld full"><label for="m">Total muatan per hari</label><div class="inp"><input type="number" id="m" value="20" min="0" step="0.5" inputmode="decimal"><em>ton</em></div></div>
+   <div class="fld"><label for="a">Muatan per rit, truk saat ini</label><div class="inp"><input type="number" id="a" value="2.5" min="0.1" step="0.1" inputmode="decimal"><em>ton</em></div></div>
+   <div class="fld"><label for="b">Muatan per rit, truk baru</label><div class="inp"><input type="number" id="b" value="5" min="0.1" step="0.1" inputmode="decimal"><em>ton</em></div></div>
+   <div class="fld"><label for="c">Biaya per rit</label><div class="inp pre"><em>Rp</em><input type="number" id="c" value="350000" min="0" step="10000" inputmode="numeric"></div></div>
+   <div class="fld"><label for="d">Hari kerja per bulan</label><div class="inp"><input type="number" id="d" value="26" min="1" max="31" inputmode="numeric"><em>hari</em></div></div>
+  </div>
+  <div class="out" aria-live="polite">
+   <div class="cmp">
+    <div><span>Rit per hari, saat ini</span><b class="num" id="o1">8</b> <small>rit</small></div>
+    <div><span>Rit per hari, truk baru</span><b class="num" id="o2" style="color:var(--red)">4</b> <small>rit</small></div>
+   </div>
+   <div class="bars"><div class="bar"><span>Saat ini</span><i id="b1" style="width:100%"></i></div><div class="bar n"><span>Truk baru</span><i id="b2" style="width:50%"></i></div></div>
+   <div class="ln"><span>Rit dihemat per bulan</span><b class="num" id="o3">104</b></div>
+   <div class="ln"><span>Pengurangan rit</span><b class="num" id="o5">50%</b></div>
+   <div class="save"><div><span>Potensi hemat per bulan</span><b class="num" id="o4">Rp36.400.000</b></div><div class="yr"><span>Per tahun</span><b class="num" id="o6">Rp436.800.000</b></div></div>
+  </div>
+  <p class="fine">Simulasi sederhana: rit = muatan harian ÷ muatan per rit, dibulatkan ke atas. Biaya per rit diasumsikan sama untuk kedua truk. Hasil nyata bergantung pada rute, karoseri, dan kondisi operasional.</p>
+ </aside>
+</div></section>
+
+<!-- RULES -->
+<section class="s" id="cara-baca"><div class="w">
+ <div class="head">
+  <div><span class="eyebrow mono">Cara membaca hasil</span><h2>Empat hal yang perlu diperhatikan.</h2></div>
+  <p>Angka dari kalkulator adalah titik awal. Gunakan panduan berikut untuk menerjemahkan hasil simulasi menjadi keputusan armada yang tepat.</p>
+ </div>
+ <div class="rules">
+  <div class="rule rv"><span class="n">01</span><h3>Rit terlalu banyak</h3><p>Jika jumlah rit per hari terlalu tinggi, sopir cepat lelah dan biaya per rit terus menumpuk. Ini tanda bahwa sudah saatnya naik ke kelas truk yang lebih besar.</p></div>
+  <div class="rule rv"><span class="n">02</span><h3>Truk sering setengah kosong</h3><p>Jika truk sering berjalan tanpa muatan penuh, kelas truk yang lebih ringan bisa lebih efisien dari sisi bahan bakar dan biaya kepemilikan.</p></div>
+  <div class="rule hl rv"><span class="n">03</span><h3>Selalu cek batas GVW</h3><p>Muatan berlebih mempercepat keausan komponen dan melanggar aturan. Pastikan muatan per rit tetap di bawah GVW dikurangi berat kosong dan karoseri.</p></div>
+  <div class="rule rv"><span class="n">04</span><h3>Bawa hasil ke dealer</h3><p>Hasil hitungan ini membantu tenaga penjual memberikan rekomendasi yang lebih tepat, termasuk konfigurasi sasis dan karoseri.</p></div>
+ </div>
+ <div class="formula rv">
+  <span class="mono">Rumus yang digunakan</span>
+  <code><b>Rit per hari</b> = muatan harian ÷ muatan per rit (dibulatkan ke atas)<br><b>Potensi hemat</b> = (rit saat ini − rit truk baru) × hari kerja × biaya per rit</code>
+ </div>
+</div></section>
+
+<!-- MODELS -->
+<section class="s models" id="kelas"><div class="w">
+ <div class="head">
+  <div><span class="eyebrow mono">Kelas truk FUSO</span><h2>Pilih kelas yang muatannya paling sesuai.</h2></div>
+  <p>Setelah mengetahui kebutuhan muatan per rit, cocokkan dengan kapasitas masing-masing kelas truk berikut. Angka GVW dan GCW menjadi batas atas total berat yang diizinkan.</p>
+ </div>
+ <div class="grid4">
+  <div class="mc rv"><div class="pic"><span class="cls mono">Truk ringan</span><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-71-Box-Alumunium.webp" alt="Canter FE 71" loading="lazy"></div><div class="bd"><h3>Canter FE 71</h3><p>Distribusi kota dan UMKM. Karoseri box, box chiller, atau flat deck.</p></div><div class="sp"><div><b class="num">5.150</b><span>kg GVW</span></div><div><b class="num">5,2 m</b><span>radius putar</span></div></div><a class="more" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Lihat detail<svg><use href="#i-arr"/></svg></a></div>
+  <div class="mc rv"><div class="pic"><span class="cls mono">Truk ringan, medan berat</span><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/karoseri-FE-SHDX-Bak-Kayu.webp" alt="Canter FE SHDX" loading="lazy"></div><div class="bd"><h3>Canter FE SHDX</h3><p>Material bangunan dan medan berat. Karoseri dump atau bak kayu.</p></div><div class="sp"><div><b class="num">8.500</b><span>kg GVW</span></div><div><b class="num">46</b><span>tan θ daya tanjak</span></div></div><a class="more" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Lihat detail<svg><use href="#i-arr"/></svg></a></div>
+  <div class="mc rv"><div class="pic"><span class="cls mono">Truk menengah</span><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/Asset-4.png" alt="Fighter X FM65FL" loading="lazy"></div><div class="bd"><h3>Fighter X FM65FL</h3><p>Distribusi antarkota. Karoseri bak kayu, wingbox, atau dump.</p></div><div class="sp"><div><b class="num">16.000</b><span>kg GVW</span></div><div><b class="num">240</b><span>PS</span></div></div><a class="more" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Lihat detail<svg><use href="#i-arr"/></svg></a></div>
+  <div class="mc rv"><div class="pic"><span class="cls mono">Penarik</span><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/th4x2/th-varian.png" alt="FM65F Tractor Head" loading="lazy"></div><div class="bd"><h3>FM65F Tractor Head</h3><p>Trailer dan kontainer untuk logistik berat dan pelabuhan.</p></div><div class="sp"><div><b class="num">36.000</b><span>kg GCW</span></div><div><b class="num">270</b><span>PS</span></div></div><a class="more" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Lihat detail<svg><use href="#i-arr"/></svg></a></div>
+ </div>
+ <p class="note">Tersedia pula Canter FE 74, FE 74 HD, FE 84G, eCanter, serta Fighter X 6x2 dan 6x4. Spesifikasi mengacu pada situs resmi FUSO dan dapat berubah sewaktu-waktu.</p>
+</div></section>
+
+<!-- HIDDEN COST -->
+<section class="s" id="layanan"><div class="w hc">
+ <div>
+  <span class="eyebrow mono">Biaya tersembunyi</span>
+  <h2>Truk yang menganggur juga punya harga.</h2>
+  <p class="lead">Hitungan rit seefisien apa pun tidak berarti jika truk berhenti di bengkel. Setiap hari truk tidak beroperasi berarti pengiriman tertunda dan pendapatan yang hilang.</p>
+  <p class="lead">Karena itu, ketersediaan layanan purna jual sama pentingnya dengan spesifikasi truk. Jaringan FUSO dirancang agar armada Anda lebih banyak berada di jalan.</p>
+  <div class="nums rv">
+   <div><b class="num">226</b><span>Dealer</span></div>
+   <div><b class="num">20</b><span>Bengkel siaga 24 jam</span></div>
+   <div><b class="num">23</b><span>Depo suku cadang</span></div>
+   <div><b class="num">138</b><span>Mobile workshop</span></div>
+   <div><b class="num">7.875</b><span>Outlet suku cadang di seluruh Indonesia</span></div>
+  </div>
+ </div>
+ <div class="svc">
+  <div class="sv rv"><div class="ph"><img src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/open-sunday.webp" alt="Bengkel Siaga 24 Jam" loading="lazy"></div><div class="bd"><svg class="ic"><use href="#i-wrench"/></svg><h3>Bengkel Siaga 24 Jam</h3><p>Kerusakan di malam hari tetap ditangani, sehingga truk dapat kembali beroperasi lebih cepat.</p></div></div>
+  <div class="sv rv"><div class="ph"><img src="https://www.ktbfuso.co.id/wp-content/uploads/2025/11/bg-free-service-desktop.webp" alt="Servis Gratis" loading="lazy"></div><div class="bd"><svg class="ic"><use href="#i-gift"/></svg><h3>Servis Gratis</h3><p>Untuk pembelian unit baru melalui dealer resmi FUSO, sesuai ketentuan yang berlaku.</p></div></div>
+  <div class="sv rv"><div class="ph"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img//telematic/telematic-main.webp" alt="FUSO Telematics" style="object-fit:contain" loading="lazy"></div><div class="bd"><svg class="ic"><use href="#i-pin"/></svg><h3>FUSO Telematics</h3><p>Pantau posisi dan rute armada secara real-time untuk perencanaan rit yang lebih akurat.</p></div></div>
+ </div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta"><div class="w">
+ <div>
+  <span class="mono">Langkah berikutnya</span>
+  <h2>Bawa hasil hitungan Anda ke dealer.</h2>
+  <p>Tenaga penjual FUSO akan membantu menerjemahkan angka simulasi menjadi rekomendasi kelas truk, konfigurasi sasis, dan karoseri yang paling sesuai.</p>
+ </div>
+ <div class="acts"><a class="btn b-red" href="https://www.ktbfuso.co.id/" target="_blank" rel="noopener">Cari dealer FUSO <svg><use href="#i-arr"/></svg></a><a class="btn b-wline" href="#hitung">Hitung ulang</a></div>
+</div>
+<div class="w"><p class="fine2">Hasil kalkulator bersifat simulasi dan bukan penawaran. Spesifikasi mengacu pada situs resmi FUSO dan dapat berubah sewaktu-waktu.</p></div>
+</section>
+
+<footer><div class="w"><img src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/fuso%20logo%20landscape.webp" alt="FUSO"><span>FUSO Indonesia · ktbfuso.co.id</span></div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const $=id=>document.getElementById(id);
+const rp=n=>(n<0?'-':'')+'Rp'+Math.round(Math.abs(n)).toLocaleString('id-ID');
+function calc(){const m=+$('m').value||0,a=+$('a').value||0,b=+$('b').value||0,c=+$('c').value||0,d=+$('d').value||0;
+ const r1=a>0?Math.ceil(m/a):0,r2=b>0?Math.ceil(m/b):0,diff=(r1-r2)*d,mo=diff*c;
+ $('o1').textContent=r1;$('o2').textContent=r2;$('o3').textContent=diff.toLocaleString('id-ID');
+ $('o5').textContent=r1>0?Math.round((r1-r2)/r1*100)+'%':'0%';
+ $('o4').textContent=rp(mo);$('o6').textContent=rp(mo*12);
+ const mx=Math.max(r1,r2,1);$('b1').style.width=(r1/mx*100)+'%';$('b2').style.width=(r2/mx*100)+'%';}
+['m','a','b','c','d'].forEach(i=>$(i).addEventListener('input',calc));calc();
+</script>
+</body>
+</html>
