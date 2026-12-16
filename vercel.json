@@ -10,6 +10,28 @@
       ],
       "destination": "https://update-mitsubishifuso.com/$1",
       "permanent": true
+    },
+    {
+      "source": "/06-cari-truk-fuso-yang-pas-dalam-3-langkah(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "https://cari-truk-fuso-yang-pas.update-mitsubishifuso.com/",
+      "permanent": false
+    },
+    {
+      "source": "/(\\d{2})-([a-z0-9-]+)(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "https://$2.update-mitsubishifuso.com/",
+      "permanent": false
     }
   ],
   "rewrites": [
