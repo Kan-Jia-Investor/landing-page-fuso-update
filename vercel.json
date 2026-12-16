@@ -1,11 +1,24 @@
 {
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "https://update-mitsubishifuso.com/$1",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "truk-yang-tepat-untuk-usaha.info-mitsubishifuso.com"
+          "value": "truk-yang-tepat-untuk-usaha.update-mitsubishifuso.com"
         }
       ],
       "destination": "/01-truk-yang-tepat-untuk-usaha/index.html"
@@ -15,7 +28,7 @@
       "has": [
         {
           "type": "host",
-          "value": "satu-merek-semua-muatan.info-mitsubishifuso.com"
+          "value": "satu-merek-semua-muatan.update-mitsubishifuso.com"
         }
       ],
       "destination": "/02-satu-merek-semua-muatan/index.html"
@@ -25,7 +38,7 @@
       "has": [
         {
           "type": "host",
-          "value": "cetak-biru-membaca-spesifikasi-truk.info-mitsubishifuso.com"
+          "value": "cetak-biru-membaca-spesifikasi-truk.update-mitsubishifuso.com"
         }
       ],
       "destination": "/03-cetak-biru-membaca-spesifikasi-truk/index.html"
@@ -35,7 +48,7 @@
       "has": [
         {
           "type": "host",
-          "value": "panel-kendali-armada-fuso.info-mitsubishifuso.com"
+          "value": "panel-kendali-armada-fuso.update-mitsubishifuso.com"
         }
       ],
       "destination": "/04-panel-kendali-armada-fuso/index.html"
@@ -45,7 +58,7 @@
       "has": [
         {
           "type": "host",
-          "value": "tujuh-layar-mengenal-fuso.info-mitsubishifuso.com"
+          "value": "tujuh-layar-mengenal-fuso.update-mitsubishifuso.com"
         }
       ],
       "destination": "/05-tujuh-layar-mengenal-fuso/index.html"
@@ -55,7 +68,7 @@
       "has": [
         {
           "type": "host",
-          "value": "cari-truk-fuso-yang-pas-dalam-3-langkah.info-mitsubishifuso.com"
+          "value": "cari-truk-fuso-yang-pas-dalam-3-langkah.update-mitsubishifuso.com"
         }
       ],
       "destination": "/06-cari-truk-fuso-yang-pas-dalam-3-langkah/index.html"
@@ -65,7 +78,7 @@
       "has": [
         {
           "type": "host",
-          "value": "perjalanan-kiriman-dari-km-0.info-mitsubishifuso.com"
+          "value": "perjalanan-kiriman-dari-km-0.update-mitsubishifuso.com"
         }
       ],
       "destination": "/07-perjalanan-kiriman-dari-km-0/index.html"
@@ -75,7 +88,7 @@
       "has": [
         {
           "type": "host",
-          "value": "nota-hitung-dulu-baru-pilih-truk.info-mitsubishifuso.com"
+          "value": "nota-hitung-dulu-baru-pilih-truk.update-mitsubishifuso.com"
         }
       ],
       "destination": "/08-nota-hitung-dulu-baru-pilih-truk/index.html"
@@ -85,7 +98,7 @@
       "has": [
         {
           "type": "host",
-          "value": "lima-puluh-lima-tahun-bergerak-bersama.info-mitsubishifuso.com"
+          "value": "lima-puluh-lima-tahun-bergerak-bersama.update-mitsubishifuso.com"
         }
       ],
       "destination": "/09-lima-puluh-lima-tahun-bergerak-bersama/index.html"
@@ -95,7 +108,7 @@
       "has": [
         {
           "type": "host",
-          "value": "dua-belas-alasan-pengusaha-pilih-fuso.info-mitsubishifuso.com"
+          "value": "dua-belas-alasan-pengusaha-pilih-fuso.update-mitsubishifuso.com"
         }
       ],
       "destination": "/10-dua-belas-alasan-pengusaha-pilih-fuso/index.html"
@@ -105,7 +118,7 @@
       "has": [
         {
           "type": "host",
-          "value": "karoseri-sesuai-usaha.info-mitsubishifuso.com"
+          "value": "karoseri-sesuai-usaha.update-mitsubishifuso.com"
         }
       ],
       "destination": "/11-karoseri-sesuai-usaha/index.html"
@@ -115,7 +128,7 @@
       "has": [
         {
           "type": "host",
-          "value": "ecanter-truk-listrik-untuk-kota.info-mitsubishifuso.com"
+          "value": "ecanter-truk-listrik-untuk-kota.update-mitsubishifuso.com"
         }
       ],
       "destination": "/12-ecanter-truk-listrik-untuk-kota/index.html"
