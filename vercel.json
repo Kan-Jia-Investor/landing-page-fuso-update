@@ -135,6 +135,86 @@
     },
     {
       "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "truk-tangguh-untuk-hasil-perkebunan.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/13-truk-tangguh-untuk-hasil-perkebunan/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "kendali-armada-dalam-genggaman.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/14-kendali-armada-dalam-genggaman/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "solusi-kepemilikan-truk-fleksibel.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/15-solusi-kepemilikan-truk-fleksibel/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "truk-andal-untuk-bisnis-kuliner.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/16-truk-andal-untuk-bisnis-kuliner/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "armada-pertama-untuk-umkm.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/17-armada-pertama-untuk-umkm/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "tangguh-menarik-beban-berat.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/18-tangguh-menarik-beban-berat/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe-shdx-andalan-proyek.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/19-canter-fe-shdx-andalan-proyek/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "tangguh-melintas-antarprovinsi.update-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/20-tangguh-melintas-antarprovinsi/index.html"
+    },
+    {
+      "source": "/",
       "destination": "/home.html"
     }
   ]
